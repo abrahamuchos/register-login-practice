@@ -1,6 +1,6 @@
 # Register & Login - Practice
 
-An app to practice login and register with Api Rest, Bloc, Dio and Clean Architecture
+An app to practice login and register with Api Rest, Bloc, Dio and Clean Architecture.
 
 [Register & Login- Flutter Guys](https://www.youtube.com/watch?v=UgCSVffNvqQ)
 
