@@ -1,0 +1,7 @@
+{
+  "data": {
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMC4wLjAuMDo4MDAwL2FwaS92MS9yZWdpc3RlciIsImlhdCI6MTc4MjkxODc5NSwiZXhwIjoxNzgyOTIyMzk1LCJuYmYiOjE3ODI5MTg3OTUsImp0aSI6InNlVkxCek9yckVCVmVZdjQiLCJzdWIiOiIzNCIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjciLCJyb2xlcyI6WyJ1c2VyIl0sInBlcm1pc3Npb25zIjpbXX0.gcNRePsNJXqHy_AN63My5_GS-6RNrwV19mhpcOukhp4",
+    "tokenType": "bearer",
+    "expiresIn": 3600
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "data": {
+    "id": 2,
+    "name": "Abraham Gonzalez",
+    "lastName": "Ankunding",
+    "email": "abraham@mail.com",
+    "roles": [
+      "user"
+    ]
+  }
+}

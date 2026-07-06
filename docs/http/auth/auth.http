@@ -1,0 +1,38 @@
+### SignUp – Register a new user
+POST {{baseUrl}}/register
+Content-Type: application/json
+
+{
+  "name": "{{$random.name.firstName}}",
+  "lastName": "{{$random.name.lastName}}",
+  "email": "{{$random.email}}",
+  "password": "password",
+  "password_confirmation": "password"
+}
+
+>> responses/signup_response.json
+
+> {%
+  client.global.set("email", response.body.data.email)
+  client.global.set("password", "password")
+  client.global.set("auth_token", response.body.data.token)
+%}
+
+
+### Login
+POST {{baseUrl}}/login
+Content-Type: application/json
+
+{
+  "email": "{{email}}",
+  "password": "{{password}}"
+}
+
+>> responses/login_response.json
+> {% client.global.set("auth_token", response.body.data.token) %}
+
+
+### Logout
+GET {{baseUrl}}/logout
+Accept: application/json
+Authorization: Bearer {{auth_token}}

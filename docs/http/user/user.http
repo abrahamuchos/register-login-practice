@@ -1,0 +1,5 @@
+GET {{baseUrl}}/profile
+Accept: application/json
+Authorization: bearer {{auth_token}}
+
+>> response/profile_response.json

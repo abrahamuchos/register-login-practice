@@ -1,0 +1,17 @@
+{
+  "message": "The name field is required. (and 3 more errors)",
+  "errors": {
+    "name": [
+      "The name field is required."
+    ],
+    "lastName": [
+      "The last name field is required."
+    ],
+    "email": [
+      "The email field is required."
+    ],
+    "password": [
+      "The password field is required."
+    ]
+  }
+}
